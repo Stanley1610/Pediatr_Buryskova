@@ -1069,6 +1069,21 @@ footer{
   flex: 0 0 auto;
 }
 
+
+.vanoce-link{display:flex;align-items:center;gap:.8rem;width:100%;margin:0 0 1.2rem;padding:0 1rem .35rem;border:1px solid #bcdcd6;border-radius:16px;background:linear-gradient(115deg,#eef9f7,#fffaf0);color:#205d54;font:inherit;font-weight:700;text-align:left;cursor:pointer}
+.vanoce-link:hover{border-color:#398479}
+.vanoce-link small{display:block;font-size:.92em;font-weight:600}
+.vanoce-link span{padding:.5rem 0}
+.vanoce-link b{margin-left:auto;font-size:1.45rem}
+.vanoce{line-height:1.55}
+.vanoce h3{display:flex;align-items:center;gap:.7rem;color:#205d54;font-size:1.35rem;line-height:1.25}
+.vanoce p{margin:.85rem 0}
+.vanoce-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1rem;margin:1.1rem 0}
+.vanoce-grid div{background:#f1faf8;border:1px solid #cde5df;padding:1rem;border-radius:16px}
+.vanoce-grid h4{color:#205d54;font-size:1.15rem;margin:0 0 .4rem}
+.vanoce-grid p{display:flex;justify-content:space-between;align-items:center;gap:.4rem;flex-wrap:wrap;margin:0;padding:.52rem 0;border-top:1px solid #d5e8e4}
+.vanoce-grid strong{white-space:nowrap;color:#205d54}
+@media(max-width:520px){.vanoce-link,.vanoce h3{gap:.5rem;padding-inline:.5rem}.vanoce-link svg,.vanoce h3 svg{width:46px;height:auto;align-self:flex-start}.vanoce-grid p span{display:grid}}
 </style>
 
 <title>Pediatr Klobouky u Brna – MUDr. Libuše Buryšková</title>
@@ -1126,6 +1141,18 @@ footer{
         <section id="home" class="hero tab-section active">
  <div>
 
+  <button type="button" class="vanoce-link" data-vanoce data-tab="news">
+    <svg aria-hidden="true" width="68" height="62" viewBox="0 0 76 70" fill="none" style="flex:none">
+  <path d="M22 0v31M50 0v18" stroke="#ad863a" stroke-width="1.4"/>
+  <path d="M18 33v-5h8v5M46 20v-5h8v5" fill="#c69e51"/>
+  <circle cx="22" cy="46" r="15" fill="#398479"/>
+  <circle cx="50" cy="30" r="12" fill="#be5960"/>
+  <path d="M22 37v18m-8-13 16 8m-16 0 16-8M40 27l5 4 5-4 5 4 5-4" stroke="#fff9e9" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="m8 10 2 6 5 2-5 2-2 6-2-6-5-2 5-2zm46 34 2 7 6 2-6 2-2 7-2-7-6-2 6-2zM68 5l1.5 4.5L74 11l-4.5 1.5L68 17l-1.5-4.5L62 11l4.5-1.5z" fill="#c79840"/>
+</svg>
+    <span>Vánoční ordinační doba<small>21. 12. 2026 – 3. 1. 2027 · Zobrazit rozpis</small></span>
+    <b aria-hidden="true">→</b>
+  </button>
   <p class="hero-subtitle">
     Vítejte na stránkách ordinace praktického lékaře pro děti a dorost.
   </p>
@@ -1346,7 +1373,37 @@ Sestra přítomná od 7:00 každý den – volejte co nejdříve.
     <span>Aktuality a zástup</span>
   </h2>
 
-  <p class="section-desc" style="font-size:1.4rem; color:#2f6f5e; text-align:center;">
+  <article class="vanoce" data-vanoce>
+    <h3><svg aria-hidden="true" width="68" height="62" viewBox="0 0 76 70" fill="none" style="flex:none">
+  <path d="M22 0v31M50 0v18" stroke="#ad863a" stroke-width="1.4"/>
+  <path d="M18 33v-5h8v5M46 20v-5h8v5" fill="#c69e51"/>
+  <circle cx="22" cy="46" r="15" fill="#398479"/>
+  <circle cx="50" cy="30" r="12" fill="#be5960"/>
+  <path d="M22 37v18m-8-13 16 8m-16 0 16-8M40 27l5 4 5-4 5 4 5-4" stroke="#fff9e9" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="m8 10 2 6 5 2-5 2-2 6-2-6-5-2 5-2zm46 34 2 7 6 2-6 2-2 7-2-7-6-2 6-2zM68 5l1.5 4.5L74 11l-4.5 1.5L68 17l-1.5-4.5L62 11l4.5-1.5z" fill="#c79840"/>
+</svg> Změna ordinační doby v období vánočních svátků</h3>
+    <p>Vážení rodiče, milí pacienti,</p>
+    <p>v období vánočních svátků <strong>od 21. 12. 2026 do 3. 1. 2027</strong> budou ordinace MUDr. Libuše Burýškové v provozu pouze v níže uvedených dnech a hodinách.</p>
+    <div class="vanoce-grid">
+    <div>
+      <h4>Ordinace Lanžhot</h4>
+      <p><span>Pondělí <span>21. 12. a 28. 12.</span></span> <strong>7:00–10:00</strong></p>
+      <p><span>Úterý <span>22. 12. a 29. 12.</span></span> <strong>7:00–10:00</strong></p>
+      <p><span>Středa <span>23. 12. a 30. 12.</span></span> <strong>7:00–10:00</strong></p>
+    </div>
+    <div>
+      <h4>Ordinace Klobouky</h4>
+      <p><span>Pondělí <span>21. 12. a 28. 12.</span></span> <strong>12:30–16:00</strong></p>
+      <p><span>Úterý <span>22. 12. a 29. 12.</span></span> <strong>7:00–10:00</strong></p>
+      <p><span>Středa <span>23. 12. a 30. 12.</span></span> <strong>11:30–14:00</strong></p>
+    </div>
+    </div>
+    <p><strong>V ostatních dnech budou obě ordinace uzavřeny.</strong> V době naší nepřítomnosti se prosím obracejte na dětskou lékařskou službu první pomoci (LSPP), a to výhradně v akutních případech, které nesnesou odkladu.</p>
+    <p>V běžné ordinační době se na Vás opět těšíme <strong>od pondělí 4. 1. 2027.</strong></p>
+    <p>Děkujeme za pochopení a přejeme Vám i Vašim dětem krásné a klidné prožití vánočních svátků, mnoho radosti, štěstí a především pevné zdraví v novém roce 2027. 🎄</p>
+    <p><strong>Tým ordinace MUDr. Libuše Burýškové</strong></p>
+  </article>
+  <p hidden id="normal-news" class="section-desc" style="font-size:1.4rem; color:#2f6f5e; text-align:center;">
     <strong>Ordinace funguje v běžném režimu.</strong>
   </p>
       </section>
@@ -2032,6 +2089,14 @@ Tvrdonice – Plynárenská 2
   </footer>
 
 <script>
+  function updateChristmasNotice() {
+    if (Date.now() < Date.parse('2027-01-04T00:00:00+01:00')) return;
+    document.querySelectorAll('[data-vanoce]').forEach(item => item.remove());
+    document.getElementById('normal-news').hidden = false;
+  }
+  updateChristmasNotice();
+  window.addEventListener('pageshow', updateChristmasNotice);
+  document.addEventListener('visibilitychange', updateChristmasNotice);
   const sections = document.querySelectorAll('.tab-section');
 
   function setActive(tabId) {
