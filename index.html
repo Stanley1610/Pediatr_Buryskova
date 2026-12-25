@@ -664,6 +664,19 @@ main{
 @media (max-width: 720px) {
   .info-grid { grid-template-columns: 1fr; }
 }
+a.digi-card {
+  display:flex; align-items:center; gap:.85rem; padding:1rem;
+  background:linear-gradient(115deg,#611e50,#32112f); color:white;
+  border-radius:var(--radius-lg); box-shadow:var(--shadow-soft);
+  text-align:left; text-decoration:none; line-height:1.4; font-size:.96rem;
+}
+.digi-card svg {flex:none}
+.digi-card strong {display:block; font-size:1.18rem; line-height:1.2; margin-bottom:.28rem}
+.digi-card b {font-size:1.35rem; margin-left:auto; color:#ffddaa}
+.digi-card:hover strong,.digi-card:focus-visible strong {text-decoration:underline}
+#digi-home .digi-card {margin-bottom:1.2rem}
+.digi-card small {display:block; font-weight:800; letter-spacing:.1em; color:#ffddaa; margin-bottom:.2rem}
+@media(max-width:480px){.digi-card svg{width:30px}a.digi-card{gap:.55rem;padding:.85rem}}
 
 
 
@@ -1153,6 +1166,7 @@ footer{
     <span>Vánoční ordinační doba<small>21. 12. 2026 – 3. 1. 2027 · Zobrazit rozpis</small></span>
     <b aria-hidden="true">→</b>
   </button>
+  <div id="digi-home"></div>
   <p class="hero-subtitle">
     Vítejte na stránkách ordinace praktického lékaře pro děti a dorost.
   </p>
@@ -1537,6 +1551,17 @@ Sestra přítomná od 7:00 každý den – volejte co nejdříve.
           <div class="desc">Služby nehrazené z veřejného zdravotního pojištění.</div>
         </span>
       </button>
+      <a class="digi-card" id="digi-parents" href="https://digirozhledna.cz/prevence-deti/">
+        <svg aria-hidden="true" width="44" height="48" viewBox="0 0 44 48">
+          <path fill="#ffda93" d="M17 14 0 8v12zm10 0 17-6v12z"/>
+          <path fill="#fff1db" d="m15 19-4 23h22l-4-23zM17 11h10v7H17z"/>
+          <path fill="#ed87ac" d="m12 10 10-8 10 8zm2 15 16-4 1 6-18 5zm-2 12 20-5 1 6-19 4z"/>
+          <path d="M14 19h16M6 43h32" stroke="#97e2dd" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <span><strong>Rodičovství v digitální době</strong>
+        <span>Praktické tipy pro zdravé používání mobilů, tabletů a počítačů najdete na DigiRozhledně.</span></span>
+        <b aria-hidden="true">↗</b>
+      </a>
     </div>
   </div>
 </section>
@@ -2091,6 +2116,24 @@ Tvrdonice – Plynárenská 2
   </footer>
 
 <script>
+  function updateDigiNotice() {
+    const slot = document.getElementById('digi-home');
+    const remaining = Date.parse('2027-01-25T00:00:00+01:00') - Date.now();
+    if (remaining <= 0) return slot.replaceChildren();
+    if (!slot.firstChild) {
+      const link = document.getElementById('digi-parents').cloneNode(true);
+      link.removeAttribute('id');
+      const badge = document.createElement('small');
+      badge.textContent = 'NOVINKA';
+      link.querySelector('strong').before(badge);
+      slot.append(link);
+    }
+    clearTimeout(updateDigiNotice.timer);
+    updateDigiNotice.timer = setTimeout(updateDigiNotice, Math.min(remaining, 86400000));
+  }
+  updateDigiNotice();
+  window.addEventListener('pageshow', updateDigiNotice);
+  document.addEventListener('visibilitychange', updateDigiNotice);
   function updateChristmasNotice() {
     if (Date.now() < Date.parse('2027-01-04T00:00:00+01:00')) return;
     document.querySelectorAll('[data-vanoce]').forEach(item => item.remove());
