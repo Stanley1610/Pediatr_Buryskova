@@ -674,6 +674,12 @@ a.digi-card {
 .digi-card strong {display:block; font-size:1.18rem; line-height:1.2; margin-bottom:.28rem}
 .digi-card b {font-size:1.35rem; margin-left:auto; color:#ffddaa}
 .digi-card:hover strong,.digi-card:focus-visible strong {text-decoration:underline}
+a.ml-card {display:flex;align-items:center;gap:.75rem;margin:0 0 .8rem;padding:.75rem 1rem;border:1px solid #cce5e5;border-radius:16px;background:#eff9f9;color:#345456;font-size:.94rem;line-height:1.45;text-decoration:none}
+a.ml-card strong {display:block;color:#126465;font-size:1.04rem;margin-bottom:.15rem}
+a.ml-card svg {flex:none;color:#127474}
+a.ml-card:hover,a.ml-card:focus-visible {background:#e2f4f4}
+a.ml-card:hover strong,a.ml-card:focus-visible strong {text-decoration:underline}
+a.ml-card b {margin-left:auto;color:#126465;font-size:1.2rem}
 #digi-home .digi-card {
   margin-bottom:1.2rem; padding:.75rem 1rem; gap:.75rem;
   background:#f7f4fa; border:1px solid #e6deed; box-shadow:none;
@@ -1177,6 +1183,11 @@ footer{
     <span>Vánoční ordinační doba<small>21. 12. 2026 – 3. 1. 2027 · Zobrazit rozpis</small></span>
     <b aria-hidden="true">→</b>
   </button>
+  <a class="ml-card" href="https://kolikml.cz/" target="_blank" rel="noopener noreferrer">
+    <svg aria-hidden="true" width="32" height="36" viewBox="0 0 32 36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="2" width="24" height="32" rx="5"/><rect x="9" y="7" width="14" height="6" rx="1" fill="#c6ebea"/><path d="M10 19h1m5 0h1m5 0h.1M10 24h1m5 0h1m5 0v5M10 29h1m5 0h1"/></svg>
+    <span><strong>Kolik ml? Kalkulačka dávkování léků pro děti</strong>Pomůže vám vypočítat dávku paracetamolu nebo ibuprofenu podle hmotnosti dítěte. Funguje přímo v prohlížeči bez instalace.</span>
+    <b aria-hidden="true">↗</b>
+  </a>
   <div id="digi-home"></div>
   <p class="hero-subtitle">
     Vítejte na stránkách ordinace praktického lékaře pro děti a dorost.
@@ -1638,7 +1649,10 @@ Sestra přítomná od 7:00 každý den – volejte co nejdříve.
     <p><strong>Příklad:</strong> 15 kg dítě × 10 mg = 150 mg na jednu dávku </p>
     
     <p style="margin-top:1rem; font-weight:900;">
-  Nepřekračujte výše uvedené doporučené dávky, více informací v příbalovém letáku.
+  Nepřekračujte doporučené dávky. Další informace najdete v příbalovém letáku konkrétního přípravku.
+</p>
+<p style="margin:1rem 0;padding:.8rem 1rem;background:#eff9f9;border-left:3px solid #469a99;border-radius:6px">
+  S výpočtem dávky paracetamolu nebo ibuprofenu podle hmotnosti dítěte vám může pomoci <a href="https://kolikml.cz/" target="_blank" rel="noopener noreferrer" style="color:#126465;font-weight:700;text-decoration:underline">webová aplikace Kolik ml?</a> Před podáním zkontrolujte sílu přípravku na obalu a dávkování v příbalovém letáku. Pokud si nejste jistí, poraďte se s lékařem nebo lékárníkem.
 </p>
 
     <p style="margin-top:1rem; font-weight:400;">
